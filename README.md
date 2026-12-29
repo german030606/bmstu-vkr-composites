@@ -67,6 +67,10 @@ Linux/MacOs:
 python3 -m venv .venv
 source .venv/bin/activate
 ```
+3. Установка зависимостей
+```bash
+pip install -r requirements.txt
+```
 
 ## Использование приложения
 Приложение поддерживает два режима работы: графический веб-интерфейс и командную строку.
